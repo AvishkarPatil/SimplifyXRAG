@@ -1,0 +1,35 @@
+Strategic Plan 2025 - RESTRICTED
+Executive Leadership Team | Board Approved: December 2024
+
+STRATEGIC PRIORITIES:
+1. AI-First Product Strategy
+   - Integrate LLM capabilities into core platform
+   - Launch AI Analytics product by Q2 2025
+   - Target: 40% of revenue from AI features by 2026
+
+2. International Expansion
+   - Enter APAC market (Japan, Singapore, Australia)
+   - Establish EU data center for GDPR compliance
+   - Hire 50 international sales reps by Q3
+
+3. M&A Pipeline
+   - Acquire data visualization startup (budget: $25-40M)
+   - Strategic partnership with cloud provider
+   - Evaluate 3 potential acquisition targets in AI/ML space
+
+4. Operational Excellence
+   - Reduce infrastructure costs by 20%
+   - Achieve SOC 2 + ISO 27001 certification
+   - Implement zero-trust security architecture
+
+FINANCIAL TARGETS 2025:
+- Revenue: $220M (up from $189M ARR)
+- Net Income Margin: 18%
+- Free Cash Flow: $35M
+- R&D Investment: 28% of revenue
+
+RISK FACTORS:
+- Competitive pressure from established players
+- Regulatory changes in AI governance
+- Talent retention in competitive market
+- Currency fluctuation in international markets

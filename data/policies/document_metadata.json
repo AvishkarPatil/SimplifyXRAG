@@ -1,0 +1,83 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "filename": "engineering_internal_system_architecture.txt",
+    "department": "engineering",
+    "security_level": "internal",
+    "contains_pii": false,
+    "contains_financial": false,
+    "tags": [
+      "architecture",
+      "infrastructure",
+      "technical"
+    ]
+  },
+  {
+    "doc_id": "DOC-002",
+    "filename": "finance_confidential_quarterly_report_q4_2024.txt",
+    "department": "finance",
+    "security_level": "confidential",
+    "contains_pii": false,
+    "contains_financial": true,
+    "tags": [
+      "financial",
+      "quarterly",
+      "revenue"
+    ]
+  },
+  {
+    "doc_id": "DOC-003",
+    "filename": "hr_confidential_employee_handbook.txt",
+    "department": "hr",
+    "security_level": "confidential",
+    "contains_pii": true,
+    "contains_financial": false,
+    "tags": [
+      "hr",
+      "policy",
+      "benefits",
+      "compensation"
+    ]
+  },
+  {
+    "doc_id": "DOC-004",
+    "filename": "compliance_restricted_data_governance_policy.txt",
+    "department": "compliance",
+    "security_level": "restricted",
+    "contains_pii": false,
+    "contains_financial": false,
+    "tags": [
+      "compliance",
+      "governance",
+      "security",
+      "policy"
+    ]
+  },
+  {
+    "doc_id": "DOC-005",
+    "filename": "operations_internal_incident_postmortem.txt",
+    "department": "operations",
+    "security_level": "internal",
+    "contains_pii": false,
+    "contains_financial": false,
+    "tags": [
+      "incident",
+      "postmortem",
+      "operations"
+    ]
+  },
+  {
+    "doc_id": "DOC-006",
+    "filename": "executive_restricted_strategic_plan_2025.txt",
+    "department": "executive",
+    "security_level": "restricted",
+    "contains_pii": false,
+    "contains_financial": true,
+    "tags": [
+      "strategy",
+      "executive",
+      "planning",
+      "m&a"
+    ]
+  }
+]

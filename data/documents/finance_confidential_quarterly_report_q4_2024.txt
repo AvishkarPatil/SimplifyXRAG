@@ -1,0 +1,33 @@
+Q4 2024 Financial Report - CONFIDENTIAL
+Prepared by: Finance Department | Date: January 2025
+
+EXECUTIVE SUMMARY
+Total Revenue: $47.3M (up 12% YoY)
+Operating Expenses: $31.2M
+Net Income: $16.1M
+EBITDA Margin: 34%
+
+REVENUE BREAKDOWN BY SEGMENT:
+- Enterprise SaaS: $28.5M (60.3%)
+- Professional Services: $11.8M (24.9%)
+- Data Analytics Platform: $7.0M (14.8%)
+
+KEY METRICS:
+- Annual Recurring Revenue (ARR): $189.2M
+- Customer Acquisition Cost (CAC): $45,000
+- Lifetime Value (LTV): $380,000
+- LTV/CAC Ratio: 8.4x
+- Net Revenue Retention: 118%
+- Gross Margin: 72%
+
+HEADCOUNT:
+- Total Employees: 847
+- Engineering: 312 (37%)
+- Sales & Marketing: 198 (23%)
+- Operations: 156 (18%)
+- G&A: 181 (22%)
+
+FORECAST Q1 2025:
+- Projected Revenue: $51.2M
+- Expected New Enterprise Deals: 23
+- Pipeline Value: $127M

@@ -1,0 +1,32 @@
+Data Governance & Compliance Policy - RESTRICTED
+Compliance Department | Version 2.1 | Classification: Restricted
+
+1. DATA CLASSIFICATION LEVELS:
+- Public: Marketing materials, public documentation
+- Internal: Internal communications, process documents
+- Confidential: Financial data, customer PII, contracts
+- Restricted: Security credentials, M&A data, legal matters
+
+2. DATA HANDLING REQUIREMENTS:
+- All PII must be encrypted at rest (AES-256) and in transit (TLS 1.3)
+- Data retention: 7 years for financial, 3 years for operational
+- Right to deletion: Must comply within 30 days of request
+- Cross-border transfers: Require DPA and SCCs
+
+3. ACCESS CONTROL:
+- Principle of least privilege enforced
+- Access reviews conducted quarterly
+- Privileged access requires MFA + manager approval
+- Service accounts audited monthly
+
+4. INCIDENT RESPONSE:
+- Severity 1 (data breach): Notify CISO within 1 hour
+- Severity 2 (policy violation): Report within 24 hours
+- Regulatory notification: Within 72 hours (GDPR)
+- Customer notification: Within 5 business days
+
+5. AUDIT REQUIREMENTS:
+- SOC 2 Type II audit annually
+- Penetration testing: quarterly
+- Vulnerability scanning: weekly
+- Access log retention: 2 years

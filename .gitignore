@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+vector_db/
+evaluation_results.json
+SUBMISSION.md

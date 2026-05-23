@@ -1,0 +1,101 @@
+transaction_id,date,vendor,category,amount,department,approved_by,status
+TXN-10000,2024-08-05,Datadog,cloud_infrastructure,402250.82,compliance,EMP-1007,completed
+TXN-10001,2024-10-12,Datadog,training,61557.94,finance,EMP-1007,completed
+TXN-10002,2024-08-14,Slack,training,359917.71,compliance,EMP-1006,completed
+TXN-10003,2024-03-22,Dell,hardware,130336.58,finance,EMP-1010,completed
+TXN-10004,2024-09-23,Dell,marketing,120383.69,operations,EMP-1001,completed
+TXN-10005,2024-04-30,Snowflake,consulting,160535.07,compliance,EMP-1001,pending
+TXN-10006,2024-03-18,Datadog,hardware,347280.96,finance,EMP-1001,completed
+TXN-10007,2024-07-27,Accenture,travel,233496.23,engineering,EMP-1003,completed
+TXN-10008,2024-07-18,Slack,marketing,10746.45,compliance,EMP-1006,completed
+TXN-10009,2024-01-04,Accenture,consulting,376984.09,operations,EMP-1008,pending
+TXN-10010,2024-09-06,Datadog,consulting,218482.15,engineering,EMP-1006,completed
+TXN-10011,2024-12-08,Deloitte,marketing,83357.32,operations,EMP-1002,completed
+TXN-10012,2024-07-20,Slack,travel,331836.88,engineering,EMP-1010,completed
+TXN-10013,2024-03-10,Dell,cloud_infrastructure,26092.03,operations,EMP-1005,pending
+TXN-10014,2024-08-20,Accenture,consulting,380853.62,operations,EMP-1004,completed
+TXN-10015,2024-05-09,Google Cloud,hardware,10672.26,compliance,EMP-1000,completed
+TXN-10016,2024-04-24,Google Cloud,training,478685.52,engineering,EMP-1000,pending
+TXN-10017,2024-04-12,AWS,travel,77038.79,finance,EMP-1007,completed
+TXN-10018,2024-10-15,Datadog,hardware,350033.02,hr,EMP-1002,completed
+TXN-10019,2024-03-24,Snowflake,software_license,289763.68,hr,EMP-1009,completed
+TXN-10020,2024-07-22,Datadog,software_license,296456.83,finance,EMP-1001,completed
+TXN-10021,2024-12-16,Slack,training,61406.48,compliance,EMP-1000,completed
+TXN-10022,2024-09-29,Deloitte,marketing,185914.87,compliance,EMP-1010,completed
+TXN-10023,2024-01-07,Deloitte,training,245610.65,operations,EMP-1005,completed
+TXN-10024,2024-12-28,Salesforce,hardware,88892.34,compliance,EMP-1010,completed
+TXN-10025,2024-11-11,Adobe,training,242265.25,operations,EMP-1009,completed
+TXN-10026,2024-06-14,Datadog,training,467376.32,hr,EMP-1007,pending
+TXN-10027,2024-08-25,Slack,travel,334426.05,hr,EMP-1000,completed
+TXN-10028,2024-06-15,Salesforce,hardware,106847.81,hr,EMP-1005,completed
+TXN-10029,2024-11-01,Snowflake,travel,6065.41,finance,EMP-1001,pending
+TXN-10030,2024-07-27,Dell,travel,379324.16,operations,EMP-1010,completed
+TXN-10031,2024-08-17,AWS,software_license,147823.56,operations,EMP-1003,completed
+TXN-10032,2024-12-05,Slack,consulting,237156.98,compliance,EMP-1005,completed
+TXN-10033,2024-10-08,Accenture,consulting,351724.62,hr,EMP-1004,completed
+TXN-10034,2024-04-28,Google Cloud,marketing,97099.56,engineering,EMP-1008,pending
+TXN-10035,2024-04-08,Datadog,marketing,242615.1,compliance,EMP-1008,completed
+TXN-10036,2024-02-21,Datadog,consulting,114514.1,finance,EMP-1004,completed
+TXN-10037,2024-12-28,Adobe,cloud_infrastructure,137881.35,engineering,EMP-1008,completed
+TXN-10038,2024-12-23,Salesforce,marketing,434362.14,operations,EMP-1001,completed
+TXN-10039,2024-10-20,Snowflake,hardware,239878.39,hr,EMP-1002,completed
+TXN-10040,2024-05-09,Dell,software_license,411235.71,operations,EMP-1007,completed
+TXN-10041,2024-10-22,AWS,cloud_infrastructure,75449.59,compliance,EMP-1004,completed
+TXN-10042,2024-05-07,Google Cloud,travel,382457.28,compliance,EMP-1009,pending
+TXN-10043,2024-09-24,Deloitte,hardware,454343.68,hr,EMP-1009,completed
+TXN-10044,2024-06-05,Slack,travel,31054.92,engineering,EMP-1003,pending
+TXN-10045,2024-05-15,Google Cloud,cloud_infrastructure,120692.72,compliance,EMP-1001,pending
+TXN-10046,2024-01-02,Deloitte,hardware,344996.2,operations,EMP-1004,completed
+TXN-10047,2024-04-28,Snowflake,marketing,142076.47,operations,EMP-1001,pending
+TXN-10048,2024-05-15,Slack,marketing,402148.93,finance,EMP-1006,completed
+TXN-10049,2024-10-05,Datadog,marketing,75345.71,hr,EMP-1002,completed
+TXN-10050,2024-01-31,Salesforce,training,154498.29,compliance,EMP-1004,completed
+TXN-10051,2024-03-04,Dell,marketing,152741.5,operations,EMP-1004,completed
+TXN-10052,2024-08-12,Google Cloud,travel,20890.53,operations,EMP-1005,completed
+TXN-10053,2024-01-14,Google Cloud,cloud_infrastructure,480993.64,compliance,EMP-1009,completed
+TXN-10054,2024-12-10,Snowflake,travel,21075.6,finance,EMP-1007,completed
+TXN-10055,2024-05-22,Salesforce,travel,218506.61,operations,EMP-1001,completed
+TXN-10056,2024-06-27,Deloitte,consulting,161208.07,engineering,EMP-1002,completed
+TXN-10057,2024-07-29,Dell,consulting,331629.18,operations,EMP-1008,completed
+TXN-10058,2024-08-20,Google Cloud,consulting,126947.03,engineering,EMP-1006,completed
+TXN-10059,2024-12-02,Adobe,hardware,207210.54,finance,EMP-1008,completed
+TXN-10060,2024-11-14,Dell,marketing,221578.44,engineering,EMP-1003,completed
+TXN-10061,2024-10-08,Salesforce,consulting,219619.93,operations,EMP-1001,completed
+TXN-10062,2024-11-18,Slack,training,120409.43,finance,EMP-1004,completed
+TXN-10063,2024-10-09,Deloitte,software_license,113125.63,engineering,EMP-1007,completed
+TXN-10064,2024-11-27,Salesforce,hardware,466393.88,hr,EMP-1008,completed
+TXN-10065,2024-07-31,Dell,hardware,122621.72,compliance,EMP-1002,completed
+TXN-10066,2024-04-07,Slack,travel,373399.98,finance,EMP-1001,completed
+TXN-10067,2024-07-31,Accenture,training,254361.1,engineering,EMP-1004,completed
+TXN-10068,2024-10-27,Slack,marketing,245330.53,finance,EMP-1007,completed
+TXN-10069,2024-06-25,Accenture,travel,381673.47,operations,EMP-1007,completed
+TXN-10070,2024-04-06,Datadog,travel,192102.45,operations,EMP-1000,completed
+TXN-10071,2024-08-30,Deloitte,hardware,494218.59,finance,EMP-1007,completed
+TXN-10072,2024-03-05,Adobe,travel,166665.36,engineering,EMP-1007,completed
+TXN-10073,2024-09-26,Dell,software_license,361499.47,operations,EMP-1010,pending
+TXN-10074,2024-02-08,Dell,training,484632.61,hr,EMP-1009,completed
+TXN-10075,2024-11-28,Google Cloud,training,164954.23,compliance,EMP-1006,completed
+TXN-10076,2024-11-16,Dell,training,270966.99,compliance,EMP-1001,pending
+TXN-10077,2024-11-19,Snowflake,cloud_infrastructure,373636.42,operations,EMP-1001,completed
+TXN-10078,2024-08-15,Salesforce,marketing,150433.57,engineering,EMP-1000,completed
+TXN-10079,2024-01-29,Snowflake,consulting,188045.7,finance,EMP-1003,completed
+TXN-10080,2024-10-16,Salesforce,cloud_infrastructure,88359.61,compliance,EMP-1006,pending
+TXN-10081,2024-09-11,Slack,cloud_infrastructure,116862.03,hr,EMP-1007,completed
+TXN-10082,2024-12-07,AWS,training,233161.37,hr,EMP-1010,pending
+TXN-10083,2024-02-07,Dell,consulting,493838.2,hr,EMP-1010,completed
+TXN-10084,2024-12-19,Snowflake,hardware,422806.66,finance,EMP-1006,completed
+TXN-10085,2024-02-24,Datadog,hardware,286389.42,compliance,EMP-1004,completed
+TXN-10086,2024-01-12,Deloitte,consulting,5040.88,engineering,EMP-1009,completed
+TXN-10087,2024-05-26,Datadog,travel,401164.05,finance,EMP-1010,pending
+TXN-10088,2024-11-13,Snowflake,marketing,378033.08,finance,EMP-1010,completed
+TXN-10089,2024-11-17,AWS,consulting,394516.63,engineering,EMP-1009,completed
+TXN-10090,2024-03-08,Google Cloud,consulting,164032.84,operations,EMP-1002,pending
+TXN-10091,2024-03-08,Adobe,consulting,265895.33,hr,EMP-1002,completed
+TXN-10092,2024-09-03,Snowflake,marketing,435328.08,engineering,EMP-1007,completed
+TXN-10093,2024-03-13,Datadog,training,338485.54,operations,EMP-1008,completed
+TXN-10094,2024-02-16,Deloitte,software_license,132964.83,engineering,EMP-1007,completed
+TXN-10095,2024-12-10,Snowflake,travel,191131.72,hr,EMP-1001,pending
+TXN-10096,2024-08-29,AWS,travel,442233.19,compliance,EMP-1005,pending
+TXN-10097,2024-11-27,Google Cloud,marketing,412103.82,hr,EMP-1010,completed
+TXN-10098,2024-02-29,Salesforce,software_license,473184.5,hr,EMP-1007,completed
+TXN-10099,2024-02-19,Datadog,travel,68696.36,operations,EMP-1005,completed

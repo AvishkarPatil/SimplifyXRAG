@@ -1,0 +1,98 @@
+{
+  "engineer": {
+    "description": "Software engineer with access to technical systems",
+    "departments": [
+      "engineering"
+    ],
+    "security_clearance": "internal",
+    "data_sources": [
+      "pdf",
+      "json",
+      "csv"
+    ],
+    "can_access_pii": false,
+    "can_access_financial": false
+  },
+  "senior_engineer": {
+    "description": "Senior engineer with broader technical access",
+    "departments": [
+      "engineering",
+      "operations"
+    ],
+    "security_clearance": "confidential",
+    "data_sources": [
+      "pdf",
+      "json",
+      "csv",
+      "sql"
+    ],
+    "can_access_pii": false,
+    "can_access_financial": false
+  },
+  "finance_analyst": {
+    "description": "Finance team member with financial data access",
+    "departments": [
+      "finance"
+    ],
+    "security_clearance": "confidential",
+    "data_sources": [
+      "csv",
+      "sql",
+      "pdf"
+    ],
+    "can_access_pii": false,
+    "can_access_financial": true
+  },
+  "hr_manager": {
+    "description": "HR manager with employee data access",
+    "departments": [
+      "hr"
+    ],
+    "security_clearance": "confidential",
+    "data_sources": [
+      "csv",
+      "pdf",
+      "sql"
+    ],
+    "can_access_pii": true,
+    "can_access_financial": false
+  },
+  "compliance_officer": {
+    "description": "Compliance officer with audit and policy access",
+    "departments": [
+      "compliance",
+      "operations",
+      "engineering"
+    ],
+    "security_clearance": "restricted",
+    "data_sources": [
+      "all"
+    ],
+    "can_access_pii": true,
+    "can_access_financial": true
+  },
+  "executive": {
+    "description": "Executive with full access to all systems",
+    "departments": [
+      "all"
+    ],
+    "security_clearance": "restricted",
+    "data_sources": [
+      "all"
+    ],
+    "can_access_pii": true,
+    "can_access_financial": true
+  },
+  "intern": {
+    "description": "Intern with minimal public access only",
+    "departments": [
+      "engineering"
+    ],
+    "security_clearance": "public",
+    "data_sources": [
+      "pdf"
+    ],
+    "can_access_pii": false,
+    "can_access_financial": false
+  }
+}

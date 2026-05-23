@@ -1,0 +1,36 @@
+Enterprise System Architecture Document
+Version: 3.2 | Last Updated: 2024-01-15 | Classification: Internal
+
+1. Overview
+Our enterprise platform consists of a microservices architecture deployed on AWS.
+The system handles approximately 50,000 requests per second at peak load.
+Core services include: Authentication Service, Data Pipeline, Analytics Engine,
+Notification Service, and the Customer Portal.
+
+2. Infrastructure
+- Primary Region: us-east-1 (Virginia)
+- DR Region: eu-west-1 (Ireland)
+- Database: PostgreSQL 15 (RDS Multi-AZ)
+- Cache: Redis Cluster (ElastiCache)
+- Message Queue: Apache Kafka (MSK)
+- Container Orchestration: EKS (Kubernetes 1.28)
+
+3. Security Architecture
+All inter-service communication uses mTLS.
+API Gateway handles rate limiting (1000 req/min per client).
+Secrets managed via AWS Secrets Manager with automatic rotation.
+WAF rules protect against OWASP Top 10 vulnerabilities.
+
+4. Deployment Pipeline
+CI/CD via GitHub Actions with the following stages:
+- Build & Unit Tests (5 min)
+- Integration Tests (15 min)
+- Security Scan (SonarQube + Snyk)
+- Staging Deployment (Blue/Green)
+- Production Deployment (Canary 5% -> 25% -> 100%)
+
+5. SLA Targets
+- API Availability: 99.95%
+- P99 Latency: < 200ms
+- Data Durability: 99.999999999% (11 nines)
+- RTO: 4 hours | RPO: 1 hour
